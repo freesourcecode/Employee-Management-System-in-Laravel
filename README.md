@@ -106,7 +106,7 @@ Finally, You are free to download the downloadable source code given below.
 <img width="768" height="432" alt="image" src="https://github.com/user-attachments/assets/5ddd3d4b-9bb5-44ab-923e-590426e1f076" />
 
 
-### 📌 Here's the full documentation for the [Employee Management System in Django](https://itsourcecode.com/free-projects/laravel/employee-management-system-in-laravel-with-source-code/)
+### 📌 Here's the full documentation for the [Employee Management System in Laravel](https://itsourcecode.com/free-projects/laravel/employee-management-system-in-laravel-with-source-code/)
 
 ---
 
